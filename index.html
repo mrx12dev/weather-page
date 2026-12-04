@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyline Weather</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-sky="clear-day">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap">
+  <div class="bar">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search for a city" autocomplete="off" aria-label="Search for a city">
+      <div class="sugg" id="sugg" hidden></div>
+    </div>
+    <button class="chip" id="loc" title="Use my location" aria-label="Use my location">📍</button>
+    <button class="chip" id="unit" title="Switch units" aria-label="Switch units">°C</button>
+  </div>
+  <div class="saved" id="saved" aria-label="Saved cities" hidden></div>
+  <main id="out"><p class="msg">Loading your forecast…</p></main>
+  <p class="foot">Data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
